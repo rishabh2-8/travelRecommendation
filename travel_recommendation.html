@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlobeTrekker Travel Recommendations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-page">
+
+    <nav>
+        <div class="nav-links">
+            <a href="travel_recommendation.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Search (e.g., beach, temple)">
+            <button id="btnSearch" type="button">Search</button>
+            <button id="btnReset" type="button">Clear</button>
+        </div>
+    </nav>
+
+    <main>
+        <div class="intro-section">
+            <h1>Explore the World with Us</h1>
+            <p>Discover the best beaches, temples, and countries for your next adventure. Enter a keyword in the search bar to get started!</p>
+            <div class="social-icons">
+                <a href="#">📘 Facebook</a>
+                <a href="#">📸 Instagram</a>
+                <a href="#">🐦 Twitter</a>
+            </div>
+        </div>
+
+        <div id="results" class="results-grid"></div>
+    </main>
+
+    <script src="travel_recommendation.js"></script>
+</body>
+</html>
